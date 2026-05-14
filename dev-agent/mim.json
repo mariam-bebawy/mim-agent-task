@@ -1,0 +1,21 @@
+{
+  "title": "dev-agent",
+  "type": "process",
+  "container": {
+    "name": "dev-agent",
+    "image": "dev-agent:1.0.0",
+    "port": 3000,
+    "binds": []
+  },
+  "env": {
+    "MCM.BASE_API_PATH": "/api/dev-agent/v1",
+    "MCM.API_ALIAS": "false",
+    "MCM.WEBSOCKET_SUPPORT": "false",
+    "MCM.DB_ENCRYPTION_SUPPORT": "false",
+    "MCM.LINKLOCAL_REPLAY_NONCE_SUPPORT": "false",
+    "MCM.MAX_EXECUTION_TIME_SEC": "120",
+    "USER2AGENT_API": "openai",
+    "INFERENCE_MODEL": "smollm2-360m",
+    "INFERENCE_API_KEY": "1234"
+  }
+}
